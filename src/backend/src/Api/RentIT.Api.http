@@ -1,0 +1,6 @@
+@RentIT.Api_HostAddress = http://localhost:5237
+
+GET {{RentIT.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
